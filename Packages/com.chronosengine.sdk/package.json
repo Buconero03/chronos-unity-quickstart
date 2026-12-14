@@ -1,0 +1,32 @@
+{
+  "name": "com.chronosengine.sdk",
+  "version": "1.0.0",
+  "displayName": "ChronosEngine Multiplayer SDK",
+  "description": "Zero-dependency C++20 authoritative multiplayer SDK (UDP CHRN + RFC 8439 ChaCha20-Poly1305 AEAD, 60/128 Hz, client-side prediction, Cross-Shard Portals & Destructible Cover) built on frozen C-ABI v4.3.0 (0x00040300).",
+  "unity": "2022.3",
+  "documentationUrl": "https://korvex.it/chronos/",
+  "changelogUrl": "https://korvex.it/chronos/",
+  "licensesUrl": "https://korvex.it/chronos/",
+  "keywords": [
+    "netcode",
+    "multiplayer",
+    "authoritative",
+    "fps",
+    "aead",
+    "chacha20",
+    "128hz",
+    "chronosengine"
+  ],
+  "author": {
+    "name": "ChronosEngine",
+    "url": "https://korvex.it/chronos/"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "samples": [
+    {
+      "displayName": "Hello World (50 Lines)",
+      "description": "Minimal drop-in scene script (~60 lines) demonstrating UDP ChaCha20-Poly1305 AEAD connection, WASD movement, replicated capsules and live RTT / ACT RTT / OVR HUD without any MegaCity dependencies.",
+      "path": "Samples~/HelloWorld50Lines"
+    }
+  ]
+}
