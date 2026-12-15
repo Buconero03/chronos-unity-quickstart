@@ -1,17 +1,18 @@
 {
   "name": "com.chronosengine.sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "ChronosEngine Multiplayer SDK",
-  "description": "Zero-dependency C++20 authoritative multiplayer SDK (UDP CHRN + RFC 8439 ChaCha20-Poly1305 AEAD, 60/128 Hz, client-side prediction, Cross-Shard Portals & Destructible Cover) built on frozen C-ABI v4.3.0 (0x00040300).",
+  "description": "Zero-dependency C++20 authoritative multiplayer SDK (UDP CHRN + RFC 8439 ChaCha20-Poly1305 AEAD, 30/60/128 Hz, Generic 6-DOF VR/Simulation Sync, Cross-Shard Portals & BVH4) built on frozen C-ABI v4.3.0 (0x00040300).",
   "unity": "2022.3",
-  "documentationUrl": "https://korvex.it/chronos/",
-  "changelogUrl": "https://korvex.it/chronos/",
-  "licensesUrl": "https://korvex.it/chronos/",
+  "documentationUrl": "https://github.com/Buconero03/chronos-unity-quickstart/blob/main/docs/SDK_INTEGRATION.md",
+  "changelogUrl": "https://github.com/Buconero03/chronos-unity-quickstart/releases",
+  "licensesUrl": "https://github.com/Buconero03/chronos-unity-quickstart/blob/main/Packages/com.chronosengine.sdk/LICENSE.md",
   "keywords": [
     "netcode",
     "multiplayer",
     "authoritative",
-    "fps",
+    "vr",
+    "simulation",
     "aead",
     "chacha20",
     "128hz",
@@ -19,7 +20,7 @@
   ],
   "author": {
     "name": "ChronosEngine",
-    "url": "https://korvex.it/chronos/"
+    "url": "https://github.com/Buconero03/chronos-unity-quickstart"
   },
   "license": "SEE LICENSE IN LICENSE.md",
   "samples": [
